@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 环境 ----
+.venv/
+venv/
+.env
+
+# ---- 本地工具（便携 git/gh、GitHub token 等，绝不入库）----
+.tools/
+
+# ---- 数据（体积大，绝不入库）----
+data/
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+*.dcm
+*.npy
+*.npz
+
+# ---- 实验产物：保留小体积的日志 / 指标 / 配置，权重不入库 ----
+experiments/*
+!experiments/*/
+experiments/*/*.pth
+experiments/*/*.pt
+experiments/*/*.ckpt
+experiments/*/*.onnx
+runs/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# ---- 推理输出 ----
+predictions/
+
+# ---- 日志与临时 ----
+logs/
+docs/logs/*.log
+tests/_work/
+.pytest_tmp/
+.pytest_cache/
+.pip-tmp/
+~$*
+Thumbs.db
+desktop.ini

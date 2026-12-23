@@ -1,0 +1,10 @@
+# 仅作为环境说明文档；实际安装请用 scripts/00_setup_env.ps1
+# （torch 需要 CUDA 专用索引，conda 的 pip 段无法表达 --index-url）
+name: lungseg
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

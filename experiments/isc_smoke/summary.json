@@ -1,0 +1,21 @@
+{
+  "best_epoch": 1,
+  "best_val_dice_subset": 0.0,
+  "val_full": {
+    "dice": 0.0,
+    "iou": 0.0,
+    "hd95": 194.49605901766392,
+    "assd": 119.75745949760595,
+    "boundary_f1": 0.0,
+    "rvd": -93.7641819718936
+  },
+  "n_val_cases": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.419150710105896,
+      "dice": 0.0,
+      "iou": 0.0
+    }
+  ]
+}

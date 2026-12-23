@@ -1,0 +1,11 @@
+{
+  "best_epoch": 14,
+  "n_val_cases": 29,
+  "val_full": {
+    "dice_mean_fg": 0.970587681501326,
+    "dice_right": 0.963930196809774,
+    "dice_left": 0.9772451661928777,
+    "dice_binary": 0.9738908163648684,
+    "pixel_acc": 0.9947706588702456
+  }
+}
