@@ -49,3 +49,7 @@ tests/_work/
 ~$*
 Thumbs.db
 desktop.ini
+
+# ---- 本地部署的 agent skills（体积大，不入库）----
+.dsh/
+
